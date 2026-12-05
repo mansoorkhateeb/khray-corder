@@ -14,3 +14,7 @@ npm start
 ```
 
 Built with Electron 8 and Electron Forge.
+
+## License
+
+[MIT](LICENSE)
